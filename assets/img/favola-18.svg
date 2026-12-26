@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Il Castello di Pietra e la Lucertola d'Oro">
+<title>Il Castello di Pietra e la Lucertola d'Oro</title>
+<defs>
+<linearGradient id="sky18" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fce4ec"/><stop offset="1" stop-color="#f8bbd0"/></linearGradient>
+<linearGradient id="castle18" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e8b4a0"/><stop offset="1" stop-color="#c49a86"/></linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#sky18)"/>
+<!-- terreno -->
+<ellipse cx="600" cy="900" rx="800" ry="220" fill="#bcaaa4"/>
+<rect x="0" y="750" width="1200" height="150" fill="#a1887f"/>
+<!-- castello medievale in pietra rosa antico -->
+<rect x="300" y="200" width="600" height="550" fill="url(#castle18)"/>
+<!-- mattoni texture -->
+<line x1="300" y1="250" x2="900" y2="250" stroke="#c49a86" stroke-width="2" opacity=".5"/>
+<line x1="300" y1="300" x2="900" y2="300" stroke="#c49a86" stroke-width="2" opacity=".5"/>
+<line x1="300" y1="350" x2="900" y2="350" stroke="#c49a86" stroke-width="2" opacity=".5"/>
+<line x1="300" y1="400" x2="900" y2="400" stroke="#c49a86" stroke-width="2" opacity=".5"/>
+<line x1="300" y1="450" x2="900" y2="450" stroke="#c49a86" stroke-width="2" opacity=".5"/>
+<line x1="300" y1="500" x2="900" y2="500" stroke="#c49a86" stroke-width="2" opacity=".5"/>
+<line x1="300" y1="550" x2="900" y2="550" stroke="#c49a86" stroke-width="2" opacity=".5"/>
+<line x1="300" y1="600" x2="900" y2="600" stroke="#c49a86" stroke-width="2" opacity=".5"/>
+<line x1="300" y1="650" x2="900" y2="650" stroke="#c49a86" stroke-width="2" opacity=".5"/>
+<line x1="300" y1="700" x2="900" y2="700" stroke="#c49a86" stroke-width="2" opacity=".5"/>
+<!-- torri -->
+<rect x="250" y="120" width="130" height="260" rx="5" fill="#d4a090"/>
+<rect x="820" y="120" width="130" height="260" rx="5" fill="#d4a090"/>
+<!-- merlature torri -->
+<rect x="248" y="100" width="28" height="35" rx="3" fill="#d4a090"/>
+<rect x="286" y="100" width="28" height="35" rx="3" fill="#d4a090"/>
+<rect x="324" y="100" width="28" height="35" rx="3" fill="#d4a090"/>
+<rect x="362" y="100" width="18" height="35" rx="3" fill="#d4a090"/>
+<rect x="820" y="100" width="28" height="35" rx="3" fill="#d4a090"/>
+<rect x="858" y="100" width="28" height="35" rx="3" fill="#d4a090"/>
+<rect x="896" y="100" width="28" height="35" rx="3" fill="#d4a090"/>
+<rect x="934" y="100" width="28" height="35" rx="3" fill="#d4a090"/>
+<!-- torre centrale più alta -->
+<rect x="480" y="60" width="240" height="200" rx="5" fill="#d4a090"/>
+<rect x="474" y="40" width="30" height="42" rx="3" fill="#d4a090"/>
+<rect x="514" y="40" width="30" height="42" rx="3" fill="#d4a090"/>
+<rect x="554" y="40" width="30" height="42" rx="3" fill="#d4a090"/>
+<rect x="594" y="40" width="30" height="42" rx="3" fill="#d4a090"/>
+<rect x="634" y="40" width="30" height="42" rx="3" fill="#d4a090"/>
+<rect x="674" y="40" width="30" height="42" rx="3" fill="#d4a090"/>
+<!-- bandierina -->
+<line x1="598" y1="40" x2="598" y2="-20" stroke="#888" stroke-width="3"/>
+<polygon points="598,-20 640,-5 598,10" fill="#e57373"/>
+<!-- finestre castello -->
+<rect x="380" y="310" width="60" height="80" rx="4" fill="#90caf9" opacity=".8"/>
+<rect x="760" y="310" width="60" height="80" rx="4" fill="#90caf9" opacity=".8"/>
+<rect x="540" y="280" width="50" height="70" rx="4" fill="#90caf9" opacity=".8"/>
+<rect x="610" y="280" width="50" height="70" rx="4" fill="#90caf9" opacity=".8"/>
+<!-- portone -->
+<path d="M520 750 L520 570 Q600 540 680 570 L680 750Z" fill="#5d4037"/>
+<path d="M540 750 L540 580 Q600 555 660 580 L660 750Z" fill="#4e342e"/>
+<!-- Lucertola d'oro sulla torre centrale -->
+<g transform="translate(598,120)">
+<!-- coda -->
+<path d="M0,0 Q-50,30 -80,70 Q-100,100 -90,130" stroke="#FFD700" stroke-width="12" fill="none" stroke-linecap="round"/>
+<!-- corpo -->
+<ellipse cx="0" cy="-20" rx="20" ry="40" fill="#FFD700"/>
+<!-- testa -->
+<ellipse cx="0" cy="-65" rx="16" ry="18" fill="#FFD700"/>
+<ellipse cx="10" cy="-60" rx="10" ry="7" fill="#FFC107"/>
+<!-- occhio -->
+<circle cx="-5" cy="-70" r="5" fill="#fff"/>
+<circle cx="-5" cy="-70" r="3" fill="#212121"/>
+<!-- lingua biforcuta -->
+<path d="M12,-55 L28,-48 M12,-55 L28,-62" stroke="#e53935" stroke-width="2" fill="none" stroke-linecap="round"/>
+<!-- zampe -->
+<line x1="-18" y1="-35" x2="-42" y2="-20" stroke="#FFD700" stroke-width="7"/>
+<line x1="18" y1="-35" x2="42" y2="-20" stroke="#FFD700" stroke-width="7"/>
+<line x1="-18" y1="0" x2="-44" y2="18" stroke="#FFD700" stroke-width="7"/>
+<line x1="18" y1="0" x2="44" y2="18" stroke="#FFD700" stroke-width="7"/>
+<!-- bagliore dorato -->
+<circle cx="0" cy="-30" r="50" fill="#FFD700" opacity=".15"/>
+</g>
+<!-- luna rosa -->
+<circle cx="100" cy="130" r="60" fill="#f8bbd0" opacity=".9"/>
+<circle cx="125" cy="115" r="55" fill="#fce4ec" opacity=".9"/>
+</svg>

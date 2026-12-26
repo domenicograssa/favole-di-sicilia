@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Il Capretto Girgentano e le Corna a Cavatappi">
+<title>Il Capretto Girgentano e le Corna a Cavatappi</title>
+<defs>
+<linearGradient id="sky14" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e1f5fe"/><stop offset="1" stop-color="#fff9e6"/></linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#sky14)"/>
+<!-- colline Agrigento sfondo -->
+<ellipse cx="200" cy="800" rx="350" ry="200" fill="#d7ccc8"/>
+<ellipse cx="700" cy="820" rx="400" ry="180" fill="#bcaaa4"/>
+<ellipse cx="1100" cy="810" rx="300" ry="190" fill="#d7ccc8"/>
+<!-- prato fiorito -->
+<rect x="0" y="620" width="1200" height="280" fill="#c8e6a0"/>
+<!-- colonne Tempio della Concordia sfondo -->
+<rect x="750" y="320" width="30" height="280" fill="#ffe0b2" opacity=".7"/>
+<rect x="810" y="320" width="30" height="280" fill="#ffe0b2" opacity=".7"/>
+<rect x="870" y="320" width="30" height="280" fill="#ffe0b2" opacity=".7"/>
+<rect x="930" y="320" width="30" height="280" fill="#ffe0b2" opacity=".7"/>
+<rect x="730" y="300" width="230" height="30" fill="#ffcc80" opacity=".7"/>
+<!-- fiori campo lilla -->
+<circle cx="80" cy="660" r="14" fill="#ce93d8"/>
+<circle cx="80" cy="660" r="7" fill="#f3e5f5"/>
+<circle cx="160" cy="680" r="12" fill="#f48fb1"/>
+<circle cx="160" cy="680" r="6" fill="white"/>
+<circle cx="240" cy="655" r="15" fill="#ce93d8"/>
+<circle cx="240" cy="655" r="7" fill="#f3e5f5"/>
+<circle cx="320" cy="670" r="11" fill="#ffe082"/>
+<circle cx="320" cy="670" r="5" fill="white"/>
+<circle cx="400" cy="660" r="14" fill="#f48fb1"/>
+<circle cx="400" cy="660" r="7" fill="white"/>
+<circle cx="900" cy="660" r="13" fill="#ce93d8"/>
+<circle cx="900" cy="660" r="6" fill="#f3e5f5"/>
+<circle cx="1000" cy="675" r="16" fill="#ffe082"/>
+<circle cx="1000" cy="675" r="8" fill="white"/>
+<circle cx="1100" cy="658" r="12" fill="#f48fb1"/>
+<circle cx="1100" cy="658" r="6" fill="white"/>
+<!-- erba -->
+<line x1="100" y1="720" x2="90" y2="660" stroke="#7cb342" stroke-width="4"/>
+<line x1="200" y1="730" x2="185" y2="668" stroke="#7cb342" stroke-width="4"/>
+<line x1="500" y1="720" x2="490" y2="660" stroke="#7cb342" stroke-width="4"/>
+<line x1="700" y1="715" x2="690" y2="658" stroke="#7cb342" stroke-width="4"/>
+<line x1="1050" y1="720" x2="1040" y2="660" stroke="#7cb342" stroke-width="4"/>
+<!-- Capretto bianco candido -->
+<g transform="translate(460,420)">
+<!-- zampe posteriori -->
+<rect x="60" y="160" width="28" height="90" rx="10" fill="white" stroke="#ddd" stroke-width="2"/>
+<rect x="110" y="160" width="28" height="90" rx="10" fill="white" stroke="#ddd" stroke-width="2"/>
+<!-- zoccoli -->
+<ellipse cx="74" cy="252" rx="16" ry="8" fill="#8d6e63"/>
+<ellipse cx="124" cy="252" rx="16" ry="8" fill="#8d6e63"/>
+<!-- corpo -->
+<ellipse cx="100" cy="140" rx="110" ry="80" fill="white" stroke="#e0e0e0" stroke-width="2"/>
+<!-- pelo soffice -->
+<ellipse cx="100" cy="100" rx="105" ry="55" fill="#f5f5f5"/>
+<!-- zampe anteriori -->
+<rect x="-20" y="160" width="28" height="95" rx="10" fill="white" stroke="#ddd" stroke-width="2"/>
+<rect x="30" y="168" width="28" height="90" rx="10" fill="white" stroke="#ddd" stroke-width="2"/>
+<ellipse cx="-6" cy="257" rx="16" ry="8" fill="#8d6e63"/>
+<ellipse cx="44" cy="252" rx="16" ry="8" fill="#8d6e63"/>
+<!-- collo -->
+<rect x="30" y="30" width="50" height="70" rx="20" fill="white" stroke="#e0e0e0" stroke-width="2"/>
+<!-- testa -->
+<ellipse cx="55" cy="10" rx="55" ry="48" fill="white" stroke="#e0e0e0" stroke-width="2"/>
+<!-- muso -->
+<ellipse cx="95" cy="18" rx="28" ry="22" fill="#f5f5f5"/>
+<circle cx="102" cy="14" r="5" fill="#777"/>
+<circle cx="118" cy="14" r="5" fill="#777"/>
+<!-- bocca sorridente -->
+<path d="M95 28 Q107 38 120 28" stroke="#888" stroke-width="3" fill="none" stroke-linecap="round"/>
+<!-- occhio -->
+<ellipse cx="30" cy="0" rx="10" ry="12" fill="#37474f"/>
+<circle cx="27" cy="-3" r="4" fill="white"/>
+<!-- orecchie -->
+<ellipse cx="0" cy="-20" rx="12" ry="22" fill="white" stroke="#ddd" stroke-width="2"/>
+<ellipse cx="0" cy="-20" rx="7" ry="15" fill="#f8bbd0"/>
+<!-- corna a cavatappi giallo crema -->
+<path d="M15,-42 Q-8,-68 10,-88 Q28,-108 15,-128 Q2,-148 18,-162" stroke="#fff9c4" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M45,-42 Q68,-68 50,-88 Q32,-108 45,-128 Q58,-148 42,-162" stroke="#fff9c4" stroke-width="10" fill="none" stroke-linecap="round"/>
+<!-- punta corna -->
+<circle cx="18" cy="-162" r="6" fill="#ffe082"/>
+<circle cx="42" cy="-162" r="6" fill="#ffe082"/>
+<!-- campanellino -->
+<circle cx="55" cy="35" r="12" fill="#ffd54f" stroke="#f9a825" stroke-width="2"/>
+<line x1="55" y1="40" x2="55" y2="48" stroke="#f9a825" stroke-width="2"/>
+<ellipse cx="55" cy="50" rx="4" ry="3" fill="#f9a825"/>
+</g>
+<!-- sole -->
+<circle cx="120" cy="120" r="65" fill="#ffe082" opacity=".9"/>
+<!-- nuvole -->
+<ellipse cx="400" cy="100" rx="100" ry="40" fill="white" opacity=".85"/>
+<ellipse cx="470" cy="88" rx="80" ry="36" fill="white" opacity=".85"/>
+<ellipse cx="900" cy="130" rx="120" ry="44" fill="white" opacity=".85"/>
+</svg>

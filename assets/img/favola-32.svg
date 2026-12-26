@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Il Pescatore di Stelle di Capo d'Orlando">
+<title>Il Pescatore di Stelle di Capo d'Orlando</title>
+<defs>
+<linearGradient id="sky32" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0d1b4b"/><stop offset=".5" stop-color="#1565c0"/><stop offset="1" stop-color="#1e88e5"/></linearGradient>
+<linearGradient id="sea32" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#1565c0"/><stop offset="1" stop-color="#0d47a1"/></linearGradient>
+<radialGradient id="moonGlow32" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fffde7"/><stop offset="1" stop-color="#fffde7" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#sky32)"/>
+<rect x="0" y="440" width="1200" height="460" fill="url(#sea32)"/>
+<!-- stelle nel cielo -->
+<circle cx="80" cy="50" r="4" fill="white" opacity=".95"/>
+<circle cx="190" cy="80" r="3" fill="white" opacity=".9"/>
+<circle cx="310" cy="40" r="4.5" fill="#ffe082" opacity=".9"/>
+<circle cx="430" cy="70" r="3" fill="white" opacity=".85"/>
+<circle cx="560" cy="30" r="4" fill="white" opacity=".95"/>
+<circle cx="720" cy="60" r="3.5" fill="#ffe082" opacity=".9"/>
+<circle cx="860" cy="45" r="4" fill="white" opacity=".9"/>
+<circle cx="1000" cy="75" r="3" fill="white" opacity=".85"/>
+<circle cx="1130" cy="50" r="4" fill="white" opacity=".95"/>
+<circle cx="140" cy="160" r="3" fill="white" opacity=".7"/>
+<circle cx="290" cy="140" r="2.5" fill="white" opacity=".7"/>
+<circle cx="480" cy="180" r="3" fill="#ffe082" opacity=".75"/>
+<circle cx="650" cy="150" r="2.5" fill="white" opacity=".7"/>
+<circle cx="820" cy="170" r="3" fill="white" opacity=".7"/>
+<circle cx="970" cy="145" r="2.5" fill="white" opacity=".7"/>
+<circle cx="1100" cy="175" r="3" fill="#ffe082" opacity=".75"/>
+<!-- luna piena riflessa sul mare -->
+<circle cx="200" cy="220" r="100" fill="url(#moonGlow32)"/>
+<circle cx="200" cy="220" r="72" fill="#fffde7" opacity=".95"/>
+<circle cx="200" cy="220" r="62" fill="#fffde7"/>
+<!-- riflesso luna sul mare -->
+<ellipse cx="200" cy="450" rx="180" ry="20" fill="#fffde7" opacity=".4"/>
+<ellipse cx="200" cy="500" rx="100" ry="10" fill="#fffde7" opacity=".25"/>
+<!-- promontorio Capo d'Orlando sullo sfondo -->
+<path d="M800 450 Q900 350 1000 380 Q1100 400 1200 380 L1200 450Z" fill="#1b5e20" opacity=".8"/>
+<path d="M850 450 Q940 360 1020 385 L1200 390 L1200 450Z" fill="#2e7d32" opacity=".6"/>
+<!-- faro sul promontorio -->
+<rect x="1050" y="300" width="25" height="85" fill="#efebe9"/>
+<path d="M1040,300 L1062,280 L1085,300Z" fill="#e53935"/>
+<circle cx="1062" cy="298" r="10" fill="#ffe082" opacity=".8"/>
+<!-- raggio del faro -->
+<path d="M1062 298 Q900 360 750 440" stroke="#ffe082" stroke-width="3" opacity=".3"/>
+<!-- barchetta verde menta -->
+<g transform="translate(450,400)">
+<!-- scafo barca -->
+<path d="M-120,50 Q-110,90 0,100 Q110,90 120,50Z" fill="#80cbc4"/>
+<path d="M-120,50 L-100,20 L100,20 L120,50Z" fill="#a5d6a7"/>
+<!-- bordo barca -->
+<path d="M-120,50 L-100,20 L100,20 L120,50" fill="none" stroke="#4db6ac" stroke-width="4"/>
+<!-- riflessione sulla barca -->
+<path d="M-80,65 Q0,75 80,65" fill="none" stroke="#b2dfdb" stroke-width="3" opacity=".5"/>
+<!-- albero maestro -->
+<rect x="-4" y="-120" width="8" height="140" rx="3" fill="#8d6e63"/>
+<!-- vela piccola (barca a vela) -->
+<path d="M0,-120 L0,10 L-60,-50Z" fill="white" opacity=".9"/>
+<!-- bimbo con cappello pescatore e canna da pesca magica -->
+<!-- gambe -->
+<rect x="-25" y="10" width="20" height="45" rx="8" fill="#5c6bc0"/>
+<rect x="5" y="10" width="20" height="45" rx="8" fill="#5c6bc0"/>
+<!-- stivali -->
+<rect x="-30" y="48" width="28" height="18" rx="5" fill="#4a148c"/>
+<rect x="2" y="48" width="28" height="18" rx="5" fill="#4a148c"/>
+<!-- corpo -->
+<rect x="-35" y="-40" width="70" height="60" rx="12" fill="#42a5f5"/>
+<!-- testa -->
+<circle cx="0" cy="-60" r="32" fill="#f5d5b0"/>
+<!-- cappello da pescatore (giallo canarino) -->
+<ellipse cx="0" cy="-90" rx="38" ry="12" fill="#FFE135"/>
+<rect x="-22" y="-102" width="44" height="18" rx="8" fill="#ffd54f"/>
+<!-- canna da pesca -->
+<line x1="30" y1="-30" x2="160" y2="-120" stroke="#8d6e63" stroke-width="4" stroke-linecap="round"/>
+<!-- filo -->
+<line x1="160" y1="-120" x2="220" y2="60" stroke="white" stroke-width="1.5" opacity=".7"/>
+<!-- amo con stella pescata! -->
+<polygon points="220,60 228,82 250,82 233,95 239,118 220,104 201,118 207,95 190,82 212,82" fill="#ffe082"/>
+<circle cx="220" cy="88" r="5" fill="#f9a825"/>
+<!-- occhi -->
+<circle cx="-10" cy="-62" r="7" fill="#37474f"/>
+<circle cx="10" cy="-62" r="7" fill="#37474f"/>
+<!-- sorriso -->
+<path d="M-10 -46 Q0 -40 10 -46" stroke="#c2185b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</g>
+<!-- stelle nell'acqua riflesse -->
+<circle cx="350" cy="540" r="3.5" fill="#ffe082" opacity=".5"/>
+<circle cx="600" cy="580" r="3" fill="white" opacity=".45"/>
+<circle cx="750" cy="560" r="4" fill="#ffe082" opacity=".5"/>
+<circle cx="900" cy="600" r="3" fill="white" opacity=".4"/>
+<!-- onde leggere -->
+<path d="M0 460 Q200 445 400 460 Q600 475 800 460 Q1000 445 1200 460" fill="none" stroke="#1e88e5" stroke-width="3" opacity=".4"/>
+</svg>

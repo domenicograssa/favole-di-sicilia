@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="La Spada del Pesce Spada che non voleva Pungere">
+<title>La Spada del Pesce Spada che non voleva Pungere</title>
+<defs>
+<linearGradient id="sea13" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#4fc3f7"/><stop offset="1" stop-color="#b2dfdb"/></linearGradient>
+<linearGradient id="sky13" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#81d4fa"/><stop offset="1" stop-color="#b3e5fc"/></linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#sky13)"/>
+<rect x="0" y="350" width="1200" height="550" fill="url(#sea13)" opacity=".9"/>
+<!-- onde -->
+<path d="M0 360 Q150 340 300 360 Q450 380 600 360 Q750 340 900 360 Q1050 380 1200 360 L1200 390 Q1050 410 900 390 Q750 370 600 390 Q450 410 300 390 Q150 370 0 390Z" fill="#81d4fa" opacity=".5"/>
+<!-- strisce verticali Stretto di Messina sullo sfondo -->
+<rect x="0" y="350" width="1200" height="550" fill="none" stroke="#4dd0e1" stroke-width="0" opacity=".3"/>
+<!-- costa Calabria sfondo -->
+<path d="M0 350 L0 550 Q100 480 200 510 Q300 540 400 490 Q450 470 500 480 L500 350Z" fill="#a5d6a7" opacity=".6"/>
+<!-- costa Sicilia sfondo -->
+<path d="M700 350 L700 480 Q800 510 900 490 Q1000 470 1100 500 Q1150 510 1200 490 L1200 350Z" fill="#a5d6a7" opacity=".6"/>
+<!-- pesce spada grande azzurro polvere -->
+<g transform="translate(500,480)">
+<!-- coda -->
+<path d="M200,0 L280,-40 L260,0 L280,40Z" fill="#90b8d0"/>
+<!-- corpo -->
+<ellipse cx="0" cy="0" rx="220" ry="65" fill="#b0d4e8"/>
+<!-- ventre più chiaro -->
+<ellipse cx="20" cy="15" rx="180" ry="38" fill="#d0e8f4"/>
+<!-- pinne -->
+<path d="M-80,-65 L-60,-130 L20,-60Z" fill="#90b8d0"/>
+<path d="M-80,65 L-70,120 L20,60Z" fill="#90b8d0"/>
+<path d="M60,0 L80,-40 L100,0 L80,40Z" fill="#90b8d0"/>
+<!-- occhio -->
+<circle cx="-160" cy="-10" r="18" fill="white"/>
+<circle cx="-160" cy="-10" r="11" fill="#37474f"/>
+<circle cx="-155" cy="-15" r="4" fill="white"/>
+<!-- naso/spada lunga -->
+<rect x="-380" y="-8" width="230" height="16" rx="8" fill="#90b8d0"/>
+<!-- ciambella rosa confetto sulla punta -->
+<g transform="translate(-390,-2)">
+<ellipse cx="0" cy="0" rx="32" ry="22" fill="#FFB7C5" stroke="#ff8fab" stroke-width="3"/>
+<ellipse cx="0" cy="0" rx="14" ry="10" fill="#b0d4e8"/>
+<!-- glassa -->
+<path d="M-28,-5 Q-15,-18 0,-18 Q15,-18 28,-5" stroke="#ff8fab" stroke-width="4" fill="none" stroke-linecap="round"/>
+<!-- codette colorate -->
+<rect x="-12" y="-20" width="5" height="8" rx="2" fill="#ffe082"/>
+<rect x="-3" y="-22" width="5" height="9" rx="2" fill="#b39ddb"/>
+<rect x="7" y="-20" width="5" height="8" rx="2" fill="#80cbc4"/>
+</g>
+</g>
+<!-- bollicine -->
+<circle cx="400" cy="420" r="8" fill="white" opacity=".5"/>
+<circle cx="350" cy="390" r="5" fill="white" opacity=".4"/>
+<circle cx="420" cy="370" r="6" fill="white" opacity=".45"/>
+<circle cx="800" cy="500" r="7" fill="white" opacity=".4"/>
+<circle cx="850" cy="460" r="4" fill="white" opacity=".35"/>
+<!-- pesciolini colorati sfondo -->
+<ellipse cx="900" cy="600" rx="30" ry="14" fill="#ffe082" opacity=".7"/>
+<polygon points="930,600 948,592 948,608" fill="#ffe082" opacity=".7"/>
+<ellipse cx="200" cy="620" rx="25" ry="12" fill="#b39ddb" opacity=".7"/>
+<polygon points="225,620 240,613 240,627" fill="#b39ddb" opacity=".7"/>
+<!-- sole sull'acqua -->
+<circle cx="1050" cy="220" r="70" fill="#ffe082" opacity=".9"/>
+<ellipse cx="900" cy="360" rx="200" ry="12" fill="#ffe082" opacity=".25"/>
+<!-- strisce di luce in acqua -->
+<line x1="900" y1="360" x2="700" y2="700" stroke="#b0d4e8" stroke-width="3" opacity=".3"/>
+<line x1="1000" y1="360" x2="900" y2="700" stroke="#b0d4e8" stroke-width="3" opacity=".3"/>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Il Grillo del Castello di Pietrarossa">
+<title>Il Grillo del Castello di Pietrarossa</title>
+<defs>
+<linearGradient id="sky27" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0d1b4b"/><stop offset=".6" stop-color="#1a237e"/><stop offset="1" stop-color="#3949ab"/></linearGradient>
+<linearGradient id="castle27" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ef9a9a"/><stop offset="1" stop-color="#c62828"/></linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#sky27)"/>
+<!-- stelle -->
+<circle cx="80" cy="50" r="3" fill="white" opacity=".9"/>
+<circle cx="180" cy="90" r="2.5" fill="white" opacity=".8"/>
+<circle cx="300" cy="40" r="3.5" fill="white" opacity=".9"/>
+<circle cx="450" cy="70" r="2" fill="white" opacity=".75"/>
+<circle cx="580" cy="30" r="3" fill="white" opacity=".9"/>
+<circle cx="700" cy="80" r="2.5" fill="white" opacity=".8"/>
+<circle cx="850" cy="45" r="3" fill="white" opacity=".9"/>
+<circle cx="1000" cy="75" r="2" fill="white" opacity=".7"/>
+<circle cx="1120" cy="50" r="3" fill="white" opacity=".85"/>
+<circle cx="120" cy="160" r="2" fill="white" opacity=".65"/>
+<circle cx="380" cy="140" r="2.5" fill="white" opacity=".7"/>
+<circle cx="650" cy="130" r="2" fill="white" opacity=".65"/>
+<circle cx="920" cy="155" r="2.5" fill="white" opacity=".7"/>
+<!-- Castello di Pietrarossa (rovine in pietra rosa antico) -->
+<rect x="200" y="250" width="800" height="650" fill="#b71c1c" opacity=".3"/><!-- base collina -->
+<!-- torre principale -->
+<rect x="450" y="100" width="300" height="550" rx="6" fill="url(#castle27)"/>
+<!-- mattoni rotti/rovine -->
+<rect x="450" y="100" width="50" height="200" rx="4" fill="#c62828"/>
+<rect x="700" y="100" width="50" height="200" rx="4" fill="#c62828"/>
+<rect x="500" y="80" width="40" height="50" rx="3" fill="#ef9a9a"/>
+<rect x="560" y="70" width="40" height="60" rx="3" fill="#ef9a9a"/>
+<rect x="660" y="75" width="40" height="55" rx="3" fill="#ef9a9a"/>
+<rect x="710" y="68" width="35" height="50" rx="3" fill="#ef9a9a"/>
+<!-- finestra arcuata -->
+<path d="M540 300 L540 420 Q600 460 660 420 L660 300Z" fill="#1a237e" opacity=".7"/>
+<path d="M550 310 L550 415 Q600 448 650 415 L650 310Z" fill="#0d1b4b" opacity=".6"/>
+<!-- luce nella finestra -->
+<ellipse cx="600" cy="380" rx="40" ry="60" fill="#ffe082" opacity=".25"/>
+<!-- muri laterali crollati -->
+<rect x="200" y="350" width="250" height="300" rx="4" fill="#c62828" opacity=".7"/>
+<rect x="750" y="380" width="230" height="270" rx="4" fill="#c62828" opacity=".7"/>
+<!-- crepe nelle mura -->
+<path d="M320 360 L340 420 L310 500" stroke="#8b0000" stroke-width="4" fill="none"/>
+<path d="M820 390 L840 450 L815 520" stroke="#8b0000" stroke-width="4" fill="none"/>
+<!-- luna -->
+<circle cx="1000" cy="130" r="72" fill="#fffde7" opacity=".9"/>
+<!-- Grillo verde menta sulla torre -->
+<g transform="translate(555,180)">
+<!-- ali trasparenti verdi -->
+<ellipse cx="-30" cy="-10" rx="65" ry="30" fill="#b2dfdb" opacity=".7" transform="rotate(-20,-30,-10)"/>
+<ellipse cx="75" cy="-10" rx="65" ry="30" fill="#b2dfdb" opacity=".7" transform="rotate(20,75,-10)"/>
+<!-- ali inferiori più piccole -->
+<ellipse cx="-15" cy="5" rx="45" ry="20" fill="#c8f7f2" opacity=".6" transform="rotate(-25,-15,5)"/>
+<ellipse cx="60" cy="5" rx="45" ry="20" fill="#c8f7f2" opacity=".6" transform="rotate(25,60,5)"/>
+<!-- corpo -->
+<ellipse cx="22" cy="20" rx="25" ry="50" fill="#66bb6a"/>
+<ellipse cx="22" cy="5" rx="22" ry="30" fill="#81c784"/>
+<!-- testa -->
+<circle cx="22" cy="-38" r="28" fill="#66bb6a"/>
+<!-- occhi grandi -->
+<circle cx="10" cy="-42" r="11" fill="white"/>
+<circle cx="34" cy="-42" r="11" fill="white"/>
+<circle cx="10" cy="-42" r="6" fill="#1b5e20"/>
+<circle cx="34" cy="-42" r="6" fill="#1b5e20"/>
+<circle cx="7" cy="-45" r="2.5" fill="white"/>
+<circle cx="31" cy="-45" r="2.5" fill="white"/>
+<!-- antenne -->
+<line x1="8" y1="-65" x2="-8" y2="-100" stroke="#388e3c" stroke-width="2.5"/>
+<line x1="36" y1="-65" x2="52" y2="-100" stroke="#388e3c" stroke-width="2.5"/>
+<circle cx="-10" cy="-102" r="5" fill="#a5d6a7"/>
+<circle cx="54" cy="-102" r="5" fill="#a5d6a7"/>
+<!-- zampe lunghe caratteristiche del grillo -->
+<line x1="0" y1="0" x2="-35" y2="20" stroke="#388e3c" stroke-width="4"/>
+<line x1="0" y1="15" x2="-38" y2="35" stroke="#388e3c" stroke-width="4"/>
+<!-- zampe posteriori saltanti -->
+<path d="M5,50 Q-20,30 -30,10" stroke="#388e3c" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M38,50 Q62,30 72,10" stroke="#388e3c" stroke-width="5" fill="none" stroke-linecap="round"/>
+<line x1="44" y1="0" x2="80" y2="20" stroke="#388e3c" stroke-width="4"/>
+<line x1="44" y1="15" x2="82" y2="35" stroke="#388e3c" stroke-width="4"/>
+<!-- violino minuscolo (tocco delicato con l'ala) -->
+<rect x="28" y="-20" width="8" height="30" rx="2" fill="#8d6e63"/>
+<ellipse cx="32" cy="-20" rx="10" ry="13" fill="#a1887f"/>
+<ellipse cx="32" cy="10" rx="8" ry="10" fill="#a1887f"/>
+<line x1="32" y1="-34" x2="32" y2="-22" stroke="#8d6e63" stroke-width="2"/>
+<!-- archetto -->
+<path d="M52,-15 Q65,5 52,25" stroke="#8d6e63" stroke-width="2.5" fill="none"/>
+<line x1="52" y1="-15" x2="52" y2="25" stroke="#8d6e63" stroke-width="1" opacity=".4"/>
+<!-- note musicali fra le stelle -->
+<text x="90" y="-60" font-size="28" fill="#ffe082" opacity=".9" font-family="serif">♪</text>
+<text x="-60" y="-70" font-size="22" fill="#ffe082" opacity=".75" font-family="serif">♫</text>
+<text x="120" y="-30" font-size="18" fill="#ffe082" opacity=".6" font-family="serif">♪</text>
+</g>
+</svg>

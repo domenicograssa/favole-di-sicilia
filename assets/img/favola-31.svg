@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="La Lucciola dell'Etna e la Scopa di Betulla">
+<title>La Lucciola dell'Etna e la Scopa di Betulla</title>
+<defs>
+<linearGradient id="sky31" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0d1b4b"/><stop offset=".5" stop-color="#1a237e"/><stop offset="1" stop-color="#4a148c"/></linearGradient>
+<radialGradient id="glow31" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffe082"/><stop offset="1" stop-color="#ffe082" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#sky31)"/>
+<!-- stelle -->
+<circle cx="100" cy="60" r="3" fill="white" opacity=".9"/>
+<circle cx="220" cy="40" r="2.5" fill="white" opacity=".8"/>
+<circle cx="380" cy="80" r="3" fill="white" opacity=".9"/>
+<circle cx="520" cy="35" r="2" fill="white" opacity=".75"/>
+<circle cx="700" cy="55" r="3" fill="white" opacity=".9"/>
+<circle cx="880" cy="40" r="2.5" fill="white" opacity=".8"/>
+<circle cx="1050" cy="70" r="3" fill="white" opacity=".9"/>
+<circle cx="1150" cy="45" r="2" fill="white" opacity=".75"/>
+<circle cx="160" cy="150" r="2" fill="white" opacity=".6"/>
+<circle cx="440" cy="130" r="2.5" fill="white" opacity=".7"/>
+<circle cx="760" cy="140" r="2" fill="white" opacity=".65"/>
+<circle cx="990" cy="120" r="2.5" fill="white" opacity=".7"/>
+<!-- Etna sfondo con cratere e lava -->
+<path d="M0 900 L0 500 Q300 400 600 380 Q900 360 1200 450 L1200 900Z" fill="#37474f"/>
+<path d="M350 500 Q500 380 600 360 Q700 340 850 420" fill="none" stroke="#ff5722" stroke-width="3" opacity=".4"/>
+<!-- crateri -->
+<ellipse cx="600" cy="355" rx="80" ry="40" fill="#212121"/>
+<!-- bagliore crateri lava -->
+<ellipse cx="600" cy="370" rx="55" ry="22" fill="#ff5722" opacity=".6"/>
+<ellipse cx="600" cy="375" rx="35" ry="14" fill="#ff8f00" opacity=".7"/>
+<!-- fiumi di lava -->
+<path d="M600 370 Q620 440 580 520 Q560 580 600 650" stroke="#ff5722" stroke-width="12" fill="none" opacity=".5"/>
+<path d="M600 370 Q550 430 530 510 Q510 580 480 640" stroke="#ff8f00" stroke-width="8" fill="none" opacity=".4"/>
+<!-- betulla (albero bianco tipico dell'Etna ad alta quota) -->
+<rect x="180" y="300" width="25" height="550" rx="8" fill="white"/>
+<rect x="185" y="300" width="15" height="550" rx="6" fill="#f5f5f5"/>
+<!-- macchie nere tipiche betulla -->
+<ellipse cx="192" cy="380" rx="12" ry="7" fill="#424242" opacity=".6"/>
+<ellipse cx="190" cy="480" rx="10" ry="6" fill="#424242" opacity=".5"/>
+<ellipse cx="193" cy="580" rx="11" ry="6" fill="#424242" opacity=".55"/>
+<ellipse cx="191" cy="680" rx="9" ry="5" fill="#424242" opacity=".5"/>
+<!-- rami -->
+<path d="M190 350 Q140 320 100 290" stroke="white" stroke-width="8" fill="none"/>
+<path d="M190 400 Q130 370 80 360" stroke="white" stroke-width="6" fill="none"/>
+<path d="M190 450 Q250 420 290 400" stroke="white" stroke-width="6" fill="none"/>
+<path d="M190 500 Q240 480 280 470" stroke="white" stroke-width="5" fill="none"/>
+<!-- foglie residue autunnali (Etna in autunno) -->
+<ellipse cx="105" cy="286" rx="15" ry="10" fill="#ff8f00" transform="rotate(-20,105,286)"/>
+<ellipse cx="82" cy="358" rx="12" ry="8" fill="#ffd54f" transform="rotate(15,82,358)"/>
+<ellipse cx="285" cy="398" rx="13" ry="9" fill="#ff8f00" transform="rotate(-10,285,398)"/>
+<!-- scopa di betulla (realizzata con rami) -->
+<g transform="translate(800,350)">
+<!-- manico -->
+<rect x="-8" y="-50" width="16" height="250" rx="6" fill="white"/>
+<!-- legatura centrale -->
+<rect x="-20" y="150" width="40" height="18" rx="5" fill="#a1887f"/>
+<!-- rami della scopa -->
+<path d="M0,165 Q-40,200 -55,280" stroke="white" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M0,165 Q-25,205 -30,285" stroke="#f0f0f0" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M0,165 Q-8,210 -5,290" stroke="white" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M0,165 Q12,210 18,290" stroke="#f0f0f0" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M0,165 Q30,205 40,285" stroke="white" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M0,165 Q48,200 60,278" stroke="#f0f0f0" stroke-width="6" fill="none" stroke-linecap="round"/>
+</g>
+<!-- Lucciola grande come una mela, giallo canarino -->
+<g transform="translate(500,360)">
+<!-- bagliore luminoso -->
+<circle cx="0" cy="0" r="90" fill="url(#glow31)" opacity=".7"/>
+<circle cx="0" cy="0" r="60" fill="#ffe082" opacity=".3"/>
+<!-- corpo cicciottello -->
+<ellipse cx="0" cy="10" rx="40" ry="50" fill="#FFE135"/>
+<ellipse cx="0" cy="0" rx="35" ry="38" fill="#fff176"/>
+<!-- addome luminescente -->
+<ellipse cx="0" cy="25" rx="28" ry="22" fill="#ffffcc"/>
+<!-- ali elitrali scure -->
+<ellipse cx="-35" cy="-5" rx="38" ry="18" fill="#33691e" opacity=".85" transform="rotate(-20,-35,-5)"/>
+<ellipse cx="35" cy="-5" rx="38" ry="18" fill="#33691e" opacity=".85" transform="rotate(20,35,-5)"/>
+<!-- testa -->
+<circle cx="0" cy="-48" r="26" fill="#FFE135"/>
+<!-- occhi grandi rotondi -->
+<circle cx="-12" cy="-50" r="10" fill="#fff"/>
+<circle cx="12" cy="-50" r="10" fill="#fff"/>
+<circle cx="-12" cy="-50" r="6" fill="#212121"/>
+<circle cx="12" cy="-50" r="6" fill="#212121"/>
+<circle cx="-9" cy="-53" r="2.5" fill="white"/>
+<circle cx="15" cy="-53" r="2.5" fill="white"/>
+<!-- antenne -->
+<line x1="-10" y1="-72" x2="-18" y2="-98" stroke="#827717" stroke-width="2.5"/>
+<line x1="10" y1="-72" x2="18" y2="-98" stroke="#827717" stroke-width="2.5"/>
+<circle cx="-20" cy="-100" r="6" fill="#FFE135"/>
+<circle cx="20" cy="-100" r="6" fill="#FFE135"/>
+<!-- scia di brillantini caldi -->
+<circle cx="80" cy="-40" r="7" fill="#ffe082" opacity=".9"/>
+<circle cx="100" cy="-20" r="5" fill="#ffd54f" opacity=".8"/>
+<circle cx="110" cy="10" r="4" fill="#ffe082" opacity=".7"/>
+<circle cx="95" cy="35" r="6" fill="#ffd54f" opacity=".8"/>
+<circle cx="-80" cy="-45" r="6" fill="#ffe082" opacity=".85"/>
+<circle cx="-100" cy="-15" r="4" fill="#ffd54f" opacity=".75"/>
+<circle cx="-95" cy="20" r="5" fill="#ffe082" opacity=".8"/>
+<!-- stelline brillantini -->
+<polygon points="130,-60 134,-48 147,-48 137,-40 140,-28 130,-36 120,-28 123,-40 113,-48 126,-48" fill="#ffe082" opacity=".8"/>
+<polygon points="-130,-55 -126,-43 -113,-43 -123,-35 -120,-23 -130,-31 -140,-23 -137,-35 -147,-43 -134,-43" fill="#ffd54f" opacity=".75"/>
+</g>
+<!-- altre lucciole piccole nel bosco -->
+<circle cx="300" cy="500" r="10" fill="#ffe082" opacity=".7"/>
+<circle cx="300" cy="500" r="20" fill="#ffe082" opacity=".2"/>
+<circle cx="950" cy="450" r="8" fill="#ffe082" opacity=".65"/>
+<circle cx="950" cy="450" r="16" fill="#ffe082" opacity=".18"/>
+<circle cx="100" cy="600" r="7" fill="#ffe082" opacity=".6"/>
+<circle cx="1100" cy="550" r="9" fill="#ffe082" opacity=".65"/>
+</svg>

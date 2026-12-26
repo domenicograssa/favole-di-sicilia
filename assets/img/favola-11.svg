@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="I Pupi Siciliani e la Giostra delle Farfalle">
+<title>I Pupi Siciliani e la Giostra delle Farfalle</title>
+<defs>
+<linearGradient id="sky11" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#b8e4f7"/><stop offset="1" stop-color="#e8f6fb"/></linearGradient>
+<radialGradient id="sun11" cx="50%" cy="30%" r="50%"><stop offset="0" stop-color="#fff9c4"/><stop offset="1" stop-color="#ffe082" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#sky11)"/>
+<ellipse cx="600" cy="200" rx="500" ry="200" fill="url(#sun11)"/>
+<!-- nuvole -->
+<ellipse cx="200" cy="120" rx="90" ry="38" fill="white" opacity=".85"/>
+<ellipse cx="270" cy="105" rx="70" ry="32" fill="white" opacity=".85"/>
+<ellipse cx="900" cy="150" rx="110" ry="42" fill="white" opacity=".85"/>
+<ellipse cx="970" cy="135" rx="80" ry="35" fill="white" opacity=".85"/>
+<!-- prato verde -->
+<ellipse cx="600" cy="900" rx="700" ry="220" fill="#c8f0a0"/>
+<rect x="0" y="720" width="1200" height="180" fill="#b8e890"/>
+<!-- farfalla grande rosa confetto (centrale) -->
+<ellipse cx="600" cy="380" rx="160" ry="90" fill="#FFB7C5" opacity=".9" transform="rotate(-15,600,380)"/>
+<ellipse cx="600" cy="380" rx="160" ry="90" fill="#FFB7C5" opacity=".9" transform="rotate(15,600,380)"/>
+<ellipse cx="600" cy="420" rx="90" ry="55" fill="#ffd6e0" opacity=".8" transform="rotate(-20,600,420)"/>
+<ellipse cx="600" cy="420" rx="90" ry="55" fill="#ffd6e0" opacity=".8" transform="rotate(20,600,420)"/>
+<!-- corpo farfalla -->
+<ellipse cx="600" cy="400" rx="18" ry="55" fill="#a0522d"/>
+<!-- antenne -->
+<line x1="600" y1="345" x2="570" y2="300" stroke="#a0522d" stroke-width="3"/>
+<line x1="600" y1="345" x2="630" y2="300" stroke="#a0522d" stroke-width="3"/>
+<circle cx="570" cy="298" r="6" fill="#FFB7C5"/>
+<circle cx="630" cy="298" r="6" fill="#FFB7C5"/>
+<!-- pupo cavaliere su farfalla -->
+<rect x="572" y="330" width="56" height="70" rx="8" fill="#c0c8d0"/><!-- armatura -->
+<ellipse cx="600" cy="325" rx="24" ry="26" fill="#f5d5b0"/><!-- testa -->
+<rect x="582" y="308" width="36" height="20" rx="4" fill="#8899aa"/><!-- elmo -->
+<!-- spada -->
+<rect x="640" y="330" width="6" height="50" rx="2" fill="#d4af37"/>
+<rect x="630" y="348" width="26" height="6" rx="2" fill="#c0c0c0"/>
+<!-- altre farfalle piccole colorate -->
+<ellipse cx="200" cy="300" rx="55" ry="32" fill="#ffe082" opacity=".85" transform="rotate(-10,200,300)"/>
+<ellipse cx="200" cy="300" rx="55" ry="32" fill="#ffe082" opacity=".85" transform="rotate(10,200,300)"/>
+<ellipse cx="200" cy="320" rx="32" ry="20" fill="#fff59d" opacity=".7" transform="rotate(-15,200,320)"/>
+<ellipse cx="200" cy="320" rx="32" ry="20" fill="#fff59d" opacity=".7" transform="rotate(15,200,320)"/>
+<ellipse cx="200" cy="302" rx="7" ry="22" fill="#8d6e63"/>
+<ellipse cx="950" cy="260" rx="60" ry="34" fill="#b39ddb" opacity=".85" transform="rotate(-8,950,260)"/>
+<ellipse cx="950" cy="260" rx="60" ry="34" fill="#b39ddb" opacity=".85" transform="rotate(8,950,260)"/>
+<ellipse cx="950" cy="280" rx="35" ry="22" fill="#d1c4e9" opacity=".75" transform="rotate(-12,950,280)"/>
+<ellipse cx="950" cy="280" rx="35" ry="22" fill="#d1c4e9" opacity=".75" transform="rotate(12,950,280)"/>
+<ellipse cx="950" cy="263" rx="7" ry="22" fill="#6d4c41"/>
+<!-- fiori sul prato -->
+<circle cx="100" cy="760" r="18" fill="#FFB7C5"/>
+<circle cx="100" cy="760" r="9" fill="#ffe082"/>
+<circle cx="300" cy="780" r="15" fill="#ffe082"/>
+<circle cx="300" cy="780" r="7" fill="white"/>
+<circle cx="500" cy="755" r="20" fill="#b39ddb"/>
+<circle cx="500" cy="755" r="10" fill="#fff9c4"/>
+<circle cx="800" cy="770" r="16" fill="#80cbc4"/>
+<circle cx="800" cy="770" r="8" fill="#fff"/>
+<circle cx="1050" cy="760" r="18" fill="#FFB7C5"/>
+<circle cx="1050" cy="760" r="9" fill="#ffe082"/>
+<!-- stelle decorative -->
+<polygon points="350,180 358,202 382,202 363,215 370,238 350,224 330,238 337,215 318,202 342,202" fill="#ffe082" opacity=".7"/>
+<polygon points="820,140 826,158 846,158 830,168 836,186 820,175 804,186 810,168 794,158 814,158" fill="#FFB7C5" opacity=".7"/>
+</svg>

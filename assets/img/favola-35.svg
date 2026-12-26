@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Il Fenicottero Rosa e la Danza del Vento di Ponente">
+<title>Il Fenicottero Rosa e la Danza del Vento di Ponente</title>
+<defs>
+<linearGradient id="sky35" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff8a65"/><stop offset=".4" stop-color="#ffcc80"/><stop offset=".7" stop-color="#FFB7C5"/><stop offset="1" stop-color="#f8bbd0"/></linearGradient>
+<linearGradient id="salt35" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#e0f7fa"/><stop offset="1" stop-color="#b2ebf2"/></linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#sky35)"/>
+<!-- tramonto e sole calante (Trapani e le saline) -->
+<circle cx="100" cy="280" r="95" fill="#ff8f00" opacity=".9"/>
+<circle cx="100" cy="280" r="75" fill="#ffcc02"/>
+<!-- riflesso sole sulle saline -->
+<ellipse cx="250" cy="650" rx="220" ry="20" fill="#ff8f00" opacity=".35"/>
+<!-- Saline di Trapani (vasche quadrate basse con acqua) -->
+<rect x="0" y="560" width="1200" height="340" fill="url(#salt35)"/>
+<!-- divisori tra le vasche -->
+<line x1="0" y1="620" x2="1200" y2="620" stroke="#80deea" stroke-width="4"/>
+<line x1="0" y1="700" x2="1200" y2="700" stroke="#80deea" stroke-width="4"/>
+<line x1="0" y1="780" x2="1200" y2="780" stroke="#80deea" stroke-width="4"/>
+<line x1="300" y1="560" x2="300" y2="900" stroke="#80deea" stroke-width="4"/>
+<line x1="600" y1="560" x2="600" y2="900" stroke="#80deea" stroke-width="4"/>
+<line x1="900" y1="560" x2="900" y2="900" stroke="#80deea" stroke-width="4"/>
+<!-- colore magico dell'acqua delle saline (rosa per l'alga Dunaliella) -->
+<rect x="0" y="560" width="300" height="60" fill="#F4B8C1" opacity=".5"/>
+<rect x="300" y="620" width="300" height="80" fill="#FFB7C5" opacity=".4"/>
+<rect x="600" y="560" width="300" height="60" fill="#F4B8C1" opacity=".45"/>
+<rect x="900" y="620" width="300" height="80" fill="#FFB7C5" opacity=".4"/>
+<rect x="0" y="700" width="600" height="80" fill="#FFB7C5" opacity=".35"/>
+<rect x="600" y="700" width="600" height="80" fill="#e0f7fa" opacity=".5"/>
+<!-- mulini a vento tipici delle saline di Trapani -->
+<rect x="950" y="340" width="25" height="220" fill="#d7ccc8"/>
+<!-- pale mulino che girano con il vento -->
+<g transform="translate(962,360)">
+<line x1="0" y1="0" x2="60" y2="-30" stroke="#bcaaa4" stroke-width="8" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="0" y2="-65" stroke="#bcaaa4" stroke-width="8" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="-60" y2="-30" stroke="#bcaaa4" stroke-width="8" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="-35" y2="55" stroke="#bcaaa4" stroke-width="8" stroke-linecap="round"/>
+<circle cx="0" cy="0" r="10" fill="#a1887f"/>
+</g>
+<rect x="1080" y="380" width="20" height="180" fill="#d7ccc8"/>
+<g transform="translate(1090,395)">
+<line x1="0" y1="0" x2="45" y2="-22" stroke="#bcaaa4" stroke-width="6" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="0" y2="-50" stroke="#bcaaa4" stroke-width="6" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="-45" y2="-22" stroke="#bcaaa4" stroke-width="6" stroke-linecap="round"/>
+<line x1="0" y1="0" x2="-28" y2="42" stroke="#bcaaa4" stroke-width="6" stroke-linecap="round"/>
+<circle cx="0" cy="0" r="8" fill="#a1887f"/>
+</g>
+<!-- Fenicottero rosa confetto elegante (su una zampa sola) -->
+<g transform="translate(500,340)">
+<!-- zampa lunga su cui è in piedi -->
+<line x1="0" y1="320" x2="0" y2="520" stroke="#ff8fab" stroke-width="10" stroke-linecap="round"/>
+<!-- dita in acqua -->
+<line x1="0" y1="520" x2="-30" y2="540" stroke="#ff8fab" stroke-width="7" stroke-linecap="round"/>
+<line x1="0" y1="520" x2="0" y2="545" stroke="#ff8fab" stroke-width="7" stroke-linecap="round"/>
+<line x1="0" y1="520" x2="30" y2="540" stroke="#ff8fab" stroke-width="7" stroke-linecap="round"/>
+<!-- altra zampa ripiegata sotto il corpo -->
+<path d="M20,310 Q50,350 45,380" stroke="#ff8fab" stroke-width="10" fill="none" stroke-linecap="round"/>
+<!-- coda -->
+<path d="M60,280 Q100,260 120,240 Q130,225 120,215" stroke="#FFB7C5" stroke-width="18" fill="none" stroke-linecap="round"/>
+<!-- corpo rotondetto -->
+<ellipse cx="0" cy="230" rx="90" ry="105" fill="#FFB7C5"/>
+<ellipse cx="0" cy="200" rx="78" ry="88" fill="#ffd6e0"/>
+<!-- ali aperte nella danza del vento -->
+<path d="M-70,200 Q-150,130 -180,60 Q-190,20 -175,0 Q-160,20 -155,60 Q-130,130 -55,200Z" fill="#FFB7C5"/>
+<path d="M-55,200 Q-130,140 -150,80 Q-158,50 -148,35" fill="none" stroke="#ff8fab" stroke-width="4" opacity=".5"/>
+<path d="M70,200 Q150,130 180,60 Q190,20 175,0 Q160,20 155,60 Q130,130 55,200Z" fill="#FFB7C5"/>
+<path d="M55,200 Q130,140 150,80 Q158,50 148,35" fill="none" stroke="#ff8fab" stroke-width="4" opacity=".5"/>
+<!-- collo lungo curvo -->
+<path d="M-20,120 Q-50,60 -30,-20 Q-10,-80 10,-90" stroke="#ff8fab" stroke-width="32" fill="none" stroke-linecap="round"/>
+<path d="M-20,120 Q-48,65 -28,-18 Q-8,-75 12,-86" stroke="#ffd6e0" stroke-width="22" fill="none" stroke-linecap="round"/>
+<!-- testa piccola -->
+<circle cx="15" cy="-98" r="32" fill="#FFB7C5"/>
+<circle cx="18" cy="-102" r="25" fill="#ffd6e0"/>
+<!-- becco tipico del fenicottero (piegato a metà, nero in punta) -->
+<path d="M38,-88 Q65,-70 68,-50 Q55,-48 40,-65 Q50,-70 38,-88Z" fill="#FFB7C5"/>
+<path d="M55,-60 Q68,-50 72,-38 Q65,-38 55,-52Z" fill="#212121"/>
+<!-- narice -->
+<ellipse cx="52" cy="-72" rx="4" ry="3" fill="#e91e63" opacity=".5"/>
+<!-- occhio giallo tipico del fenicottero -->
+<circle cx="22" cy="-108" r="9" fill="#ffd54f"/>
+<circle cx="22" cy="-108" r="5" fill="#212121"/>
+<circle cx="19" cy="-111" r="2" fill="white"/>
+<!-- piume decorative sul dorso -->
+<path d="M50,240 Q80,210 100,180" stroke="#ff8fab" stroke-width="8" fill="none" stroke-linecap="round"/>
+<path d="M55,260 Q90,230 115,205" stroke="#ffd6e0" stroke-width="6" fill="none" stroke-linecap="round"/>
+</g>
+<!-- vento visibile (linee curve nel cielo) -->
+<path d="M-0 200 Q200 150 400 200 Q600 250 800 180 Q1000 110 1200 180" fill="none" stroke="white" stroke-width="3" opacity=".3"/>
+<path d="M0 280 Q300 240 600 280 Q900 320 1200 270" fill="none" stroke="white" stroke-width="2" opacity=".2"/>
+<!-- riflesso fenicottero nell'acqua della salina -->
+<ellipse cx="500" cy="600" rx="80" ry="25" fill="#FFB7C5" opacity=".4"/>
+<ellipse cx="500" cy="625" rx="50" ry="15" fill="#FFB7C5" opacity=".3"/>
+<!-- altri fenicotteri sullo sfondo -->
+<g transform="translate(200,500)">
+<line x1="0" y1="0" x2="0" y2="80" stroke="#ff8fab" stroke-width="6"/>
+<ellipse cx="0" cy="-30" rx="35" ry="45" fill="#FFB7C5" opacity=".7"/>
+<path d="M-15,-60 Q-30,-80 -20,-95" stroke="#ff8fab" stroke-width="14" fill="none"/>
+<circle cx="-20" cy="-100" r="15" fill="#FFB7C5" opacity=".7"/>
+</g>
+<g transform="translate(800,510)">
+<line x1="0" y1="0" x2="0" y2="70" stroke="#ff8fab" stroke-width="5"/>
+<ellipse cx="0" cy="-25" rx="28" ry="38" fill="#FFB7C5" opacity=".6"/>
+<path d="M-12,-52 Q-24,-68 -16,-80" stroke="#ff8fab" stroke-width="12" fill="none"/>
+<circle cx="-16" cy="-85" r="12" fill="#FFB7C5" opacity=".6"/>
+</g>
+</svg>

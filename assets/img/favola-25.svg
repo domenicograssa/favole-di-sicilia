@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="L'Asinello Pantesco che voleva Volare">
+<title>L'Asinello Pantesco che voleva Volare</title>
+<defs>
+<linearGradient id="sky25" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#b3e5fc"/><stop offset=".7" stop-color="#e1f5fe"/><stop offset="1" stop-color="#fff9e6"/></linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#sky25)"/>
+<!-- isola di Pantelleria sullo sfondo -->
+<ellipse cx="600" cy="820" rx="700" ry="200" fill="#8bc34a"/>
+<rect x="0" y="750" width="1200" height="150" fill="#7cb342"/>
+<!-- prato fiori giallo canarino -->
+<circle cx="80" cy="780" r="14" fill="#FFE135"/>
+<circle cx="80" cy="780" r="7" fill="white"/>
+<circle cx="180" cy="800" r="12" fill="#FFE135"/>
+<circle cx="180" cy="800" r="6" fill="white"/>
+<circle cx="280" cy="775" r="15" fill="#FFE135"/>
+<circle cx="280" cy="775" r="7" fill="white"/>
+<circle cx="380" cy="795" r="11" fill="#FFE135"/>
+<circle cx="380" cy="795" r="5" fill="white"/>
+<circle cx="480" cy="778" r="13" fill="#FFE135"/>
+<circle cx="480" cy="778" r="6" fill="white"/>
+<circle cx="720" cy="790" r="14" fill="#FFE135"/>
+<circle cx="720" cy="790" r="7" fill="white"/>
+<circle cx="880" cy="775" r="16" fill="#FFE135"/>
+<circle cx="880" cy="775" r="8" fill="white"/>
+<circle cx="1020" cy="795" r="12" fill="#FFE135"/>
+<circle cx="1020" cy="795" r="6" fill="white"/>
+<circle cx="1150" cy="780" r="15" fill="#FFE135"/>
+<circle cx="1150" cy="780" r="7" fill="white"/>
+<!-- dammuso (casa tipica di Pantelleria) sullo sfondo -->
+<rect x="850" y="620" width="180" height="130" rx="5" fill="#efebe9"/>
+<ellipse cx="940" cy="620" rx="90" ry="30" fill="#d7ccc8"/><!-- cupola -->
+<!-- Asinello pantesco marrone caffelatte (che salta/vola) -->
+<g transform="translate(380,330)">
+<!-- ombra sotto -->
+<ellipse cx="180" cy="420" rx="130" ry="25" fill="#5d4037" opacity=".2"/>
+<!-- coda -->
+<path d="M320,200 Q380,180 370,140 Q360,110 340,120" stroke="#8B5E3C" stroke-width="14" fill="none" stroke-linecap="round"/>
+<ellipse cx="338" cy="118" rx="20" ry="12" fill="#6d4c41"/>
+<!-- zampe (in posizione di salto) -->
+<path d="M80,280 Q60,320 30,340" stroke="#8B5E3C" stroke-width="20" fill="none" stroke-linecap="round"/>
+<path d="M150,290 Q140,340 120,360" stroke="#8B5E3C" stroke-width="20" fill="none" stroke-linecap="round"/>
+<path d="M220,280 Q250,320 270,350" stroke="#8B5E3C" stroke-width="20" fill="none" stroke-linecap="round"/>
+<path d="M280,290 Q320,330 340,360" stroke="#8B5E3C" stroke-width="20" fill="none" stroke-linecap="round"/>
+<!-- zoccoli -->
+<ellipse cx="26" cy="344" rx="22" ry="12" fill="#4e342e"/>
+<ellipse cx="116" cy="363" rx="22" ry="12" fill="#4e342e"/>
+<ellipse cx="272" cy="354" rx="22" ry="12" fill="#4e342e"/>
+<ellipse cx="343" cy="363" rx="22" ry="12" fill="#4e342e"/>
+<!-- corpo rotondetto -->
+<ellipse cx="180" cy="190" rx="155" ry="110" fill="#8B5E3C"/>
+<ellipse cx="180" cy="165" rx="140" ry="90" fill="#9e6b44"/>
+<!-- pancia più chiara -->
+<ellipse cx="185" cy="200" rx="100" ry="70" fill="#a1887f"/>
+<!-- collo -->
+<rect x="80" y="60" width="70" height="100" rx="25" fill="#8B5E3C"/>
+<!-- testa grande -->
+<ellipse cx="80" cy="20" rx="80" ry="65" fill="#8B5E3C"/>
+<ellipse cx="90" cy="10" rx="72" ry="58" fill="#9e6b44"/>
+<!-- muso allungato -->
+<ellipse cx="10" cy="35" rx="50" ry="35" fill="#a1887f"/>
+<ellipse cx="0" cy="40" rx="30" ry="20" fill="#bcaaa4"/>
+<!-- narici -->
+<ellipse cx="-15" cy="38" rx="6" ry="4" fill="#7d5a44"/>
+<ellipse cx="10" cy="42" rx="6" ry="4" fill="#7d5a44"/>
+<!-- occhi grandi e sognanti -->
+<ellipse cx="75" cy="-15" rx="18" ry="20" fill="white"/>
+<ellipse cx="75" cy="-15" rx="11" ry="13" fill="#37474f"/>
+<circle cx="70" cy="-20" r="4" fill="white"/>
+<!-- ciglia lunghe -->
+<line x1="62" y1="-32" x2="58" y2="-42" stroke="#5d4037" stroke-width="2"/>
+<line x1="70" y1="-34" x2="68" y2="-44" stroke="#5d4037" stroke-width="2"/>
+<line x1="78" y1="-33" x2="78" y2="-43" stroke="#5d4037" stroke-width="2"/>
+<line x1="86" y1="-30" x2="88" y2="-40" stroke="#5d4037" stroke-width="2"/>
+<!-- bocca sorridente -->
+<path d="M-18 52 Q0 66 18 52" stroke="#8d6e63" stroke-width="3" fill="none" stroke-linecap="round"/>
+<!-- orecchie lunghissime -->
+<rect x="35" y="-80" width="25" height="90" rx="12" fill="#8B5E3C"/>
+<rect x="100" y="-75" width="25" height="90" rx="12" fill="#8B5E3C"/>
+<rect x="40" y="-76" width="15" height="80" rx="8" fill="#f8bbd0"/>
+<rect x="105" y="-71" width="15" height="80" rx="8" fill="#f8bbd0"/>
+<!-- ali improvvisate di farfalla (il sogno!) -->
+<ellipse cx="50" cy="100" rx="100" ry="60" fill="#FFB7C5" opacity=".75" transform="rotate(-30,50,100)"/>
+<ellipse cx="310" cy="100" rx="100" ry="60" fill="#FFB7C5" opacity=".75" transform="rotate(30,310,100)"/>
+<ellipse cx="70" cy="140" rx="65" ry="40" fill="#ffd6e0" opacity=".7" transform="rotate(-40,70,140)"/>
+<ellipse cx="290" cy="140" rx="65" ry="40" fill="#ffd6e0" opacity=".7" transform="rotate(40,290,140)"/>
+<!-- stelle e stelline intorno -->
+<polygon points="180,-30 185,-18 198,-18 188,-10 192,3 180,-5 168,3 172,-10 162,-18 175,-18" fill="#ffe082" opacity=".9"/>
+</g>
+<!-- sole e nuvole -->
+<circle cx="100" cy="120" r="65" fill="#ffe082" opacity=".9"/>
+<ellipse cx="450" cy="100" rx="100" ry="40" fill="white" opacity=".85"/>
+<ellipse cx="530" cy="86" rx="80" ry="35" fill="white" opacity=".85"/>
+<ellipse cx="900" cy="130" rx="110" ry="44" fill="white" opacity=".85"/>
+</svg>

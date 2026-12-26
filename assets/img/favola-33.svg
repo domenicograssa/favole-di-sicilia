@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Il Riccio di Mare e la Collana di Perle">
+<title>Il Riccio di Mare e la Collana di Perle</title>
+<defs>
+<linearGradient id="sea33" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#80deea"/><stop offset="1" stop-color="#006064"/></linearGradient>
+<linearGradient id="sand33" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff9c4"/><stop offset="1" stop-color="#ffe082"/></linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#sea33)"/>
+<!-- sabbia bianca sul fondo (Agrigento - mare cristallino) -->
+<ellipse cx="600" cy="920" rx="800" ry="250" fill="url(#sand33)"/>
+<!-- luce che filtra dall'alto (raggi solari sott'acqua) -->
+<path d="M200 0 L250 900" stroke="#b2ebf2" stroke-width="15" opacity=".12"/>
+<path d="M450 0 L480 900" stroke="#b2ebf2" stroke-width="12" opacity=".1"/>
+<path d="M700 0 L720 900" stroke="#b2ebf2" stroke-width="18" opacity=".12"/>
+<path d="M950 0 L970 900" stroke="#b2ebf2" stroke-width="10" opacity=".1"/>
+<!-- alghe verdi -->
+<path d="M100 900 Q80 750 100 650 Q120 560 90 480" stroke="#2e7d32" stroke-width="12" fill="none" stroke-linecap="round"/>
+<path d="M130 900 Q155 780 135 680 Q115 590 140 500" stroke="#388e3c" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M1050 900 Q1070 760 1045 660 Q1020 570 1060 490" stroke="#2e7d32" stroke-width="12" fill="none" stroke-linecap="round"/>
+<path d="M1090 900 Q1110 780 1085 675 Q1060 580 1100 500" stroke="#388e3c" stroke-width="10" fill="none" stroke-linecap="round"/>
+<!-- coralli rossi -->
+<path d="M300 900 L300 750 L280 720 M300 780 L320 755 M300 800 L285 780" stroke="#e53935" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M900 900 L900 760 L878 730 M900 785 L922 760 M900 808 L883 788" stroke="#f06292" stroke-width="6" fill="none" stroke-linecap="round"/>
+<!-- conchiglie -->
+<ellipse cx="200" cy="880" rx="30" ry="18" fill="#ffe082" transform="rotate(-10,200,880)"/>
+<ellipse cx="500" cy="875" rx="25" ry="15" fill="#FFB7C5" transform="rotate(8,500,875)"/>
+<ellipse cx="800" cy="880" rx="28" ry="17" fill="#e0d5c5" transform="rotate(-5,800,880)"/>
+<!-- Riccio di mare lilla chiaro (protagonista) -->
+<g transform="translate(500,560)">
+<!-- corpo riccio (emisfera) -->
+<ellipse cx="0" cy="0" rx="100" ry="70" fill="#ce93d8"/>
+<ellipse cx="0" cy="-10" rx="85" ry="58" fill="#ba68c8"/>
+<!-- aculei -->
+<line x1="0" y1="-70" x2="0" y2="-130" stroke="#ab47bc" stroke-width="5" stroke-linecap="round"/>
+<line x1="35" y1="-62" x2="55" y2="-118" stroke="#ab47bc" stroke-width="5" stroke-linecap="round"/>
+<line x1="65" y1="-45" x2="100" y2="-90" stroke="#ab47bc" stroke-width="5" stroke-linecap="round"/>
+<line x1="85" y1="-20" x2="135" y2="-40" stroke="#ab47bc" stroke-width="5" stroke-linecap="round"/>
+<line x1="90" y1="10" x2="145" y2="5" stroke="#ab47bc" stroke-width="5" stroke-linecap="round"/>
+<line x1="-35" y1="-62" x2="-55" y2="-118" stroke="#ab47bc" stroke-width="5" stroke-linecap="round"/>
+<line x1="-65" y1="-45" x2="-100" y2="-90" stroke="#ab47bc" stroke-width="5" stroke-linecap="round"/>
+<line x1="-85" y1="-20" x2="-135" y2="-40" stroke="#ab47bc" stroke-width="5" stroke-linecap="round"/>
+<line x1="-90" y1="10" x2="-145" y2="5" stroke="#ab47bc" stroke-width="5" stroke-linecap="round"/>
+<line x1="-70" y1="38" x2="-110" y2="58" stroke="#ab47bc" stroke-width="5" stroke-linecap="round"/>
+<line x1="70" y1="38" x2="110" y2="58" stroke="#ab47bc" stroke-width="5" stroke-linecap="round"/>
+<line x1="-35" y1="58" x2="-40" y2="100" stroke="#ab47bc" stroke-width="5" stroke-linecap="round"/>
+<line x1="35" y1="58" x2="40" y2="100" stroke="#ab47bc" stroke-width="5" stroke-linecap="round"/>
+<!-- aculeo speciale con perla appoggiata -->
+<line x1="0" y1="-70" x2="15" y2="-145" stroke="#9c27b0" stroke-width="7" stroke-linecap="round"/>
+<!-- COLLANA DI PERLE sull'aculeo -->
+<!-- perla principale (grossa) sulla punta -->
+<circle cx="18" cy="-150" r="18" fill="white"/>
+<circle cx="18" cy="-150" r="14" fill="#f5f5f5"/>
+<!-- riflesso perla -->
+<circle cx="12" cy="-157" r="5" fill="white" opacity=".9"/>
+<!-- collana che scende a cascata dall'aculeo -->
+<circle cx="10" cy="-135" r="10" fill="white"/>
+<circle cx="2" cy="-118" r="9" fill="#f5f5f5"/>
+<circle cx="-6" cy="-102" r="10" fill="white"/>
+<circle cx="-12" cy="-85" r="9" fill="#f5f5f5"/>
+<circle cx="-15" cy="-68" r="10" fill="white"/>
+<!-- filo collana -->
+<path d="M18,-150 Q10,-120 -2,-98 Q-10,-80 -15,-60" stroke="#e0e0e0" stroke-width="2" fill="none"/>
+<!-- occhi del riccio (piccoli e simpatici) -->
+<circle cx="-20" cy="5" r="8" fill="white"/>
+<circle cx="20" cy="5" r="8" fill="white"/>
+<circle cx="-20" cy="5" r="5" fill="#37474f"/>
+<circle cx="20" cy="5" r="5" fill="#37474f"/>
+</g>
+<!-- bollicine -->
+<circle cx="350" cy="400" r="8" fill="white" opacity=".4"/>
+<circle cx="370" cy="350" r="5" fill="white" opacity=".35"/>
+<circle cx="360" cy="300" r="4" fill="white" opacity=".3"/>
+<circle cx="800" cy="380" r="7" fill="white" opacity=".4"/>
+<circle cx="820" cy="330" r="5" fill="white" opacity=".35"/>
+<!-- piccoli pesci colorati -->
+<ellipse cx="150" cy="350" rx="25" ry="12" fill="#80cbc4"/>
+<polygon points="175,350 192,343 192,357" fill="#80cbc4"/>
+<ellipse cx="1000" cy="320" rx="22" ry="10" fill="#ffe082"/>
+<polygon points="1022,320 1037,314 1037,326" fill="#ffe082"/>
+</svg>

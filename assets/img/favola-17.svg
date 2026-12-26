@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Il Cioccolatino di Modica che temeva il Sole">
+<title>Il Cioccolatino di Modica che temeva il Sole</title>
+<defs>
+<linearGradient id="sky17" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff9c4"/><stop offset=".6" stop-color="#ffe0b2"/><stop offset="1" stop-color="#ffcc80"/></linearGradient>
+<radialGradient id="sun17" cx="75%" cy="15%" r="40%"><stop offset="0" stop-color="#ffe082"/><stop offset=".5" stop-color="#ffcc02"/><stop offset="1" stop-color="#ffcc02" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#sky17)"/>
+<ellipse cx="900" cy="135" rx="300" ry="200" fill="url(#sun17)"/>
+<!-- sole -->
+<circle cx="950" cy="100" r="88" fill="#ffe135" opacity=".95"/>
+<circle cx="950" cy="100" r="70" fill="#ffd54f"/>
+<!-- raggi sole -->
+<line x1="950" y1="0" x2="950" y2="-20" stroke="#ffe082" stroke-width="6" opacity=".7"/>
+<line x1="1030" y1="20" x2="1055" y2="0" stroke="#ffe082" stroke-width="6" opacity=".7"/>
+<line x1="1060" y1="100" x2="1090" y2="100" stroke="#ffe082" stroke-width="6" opacity=".7"/>
+<line x1="1030" y1="180" x2="1055" y2="200" stroke="#ffe082" stroke-width="6" opacity=".7"/>
+<line x1="870" y1="20" x2="845" y2="0" stroke="#ffe082" stroke-width="6" opacity=".7"/>
+<line x1="840" y1="100" x2="810" y2="100" stroke="#ffe082" stroke-width="6" opacity=".7"/>
+<line x1="870" y1="180" x2="845" y2="200" stroke="#ffe082" stroke-width="6" opacity=".7"/>
+<!-- architettura barocca Modica -->
+<rect x="0" y="400" width="1200" height="500" fill="#d7ccc8"/>
+<rect x="50" y="350" width="150" height="320" rx="5" fill="#efebe9"/>
+<rect x="220" y="380" width="120" height="290" rx="5" fill="#d7ccc8"/>
+<rect x="360" y="360" width="160" height="310" rx="5" fill="#efebe9"/>
+<!-- finestre -->
+<rect x="90" y="400" width="40" height="55" rx="3" fill="#b0d4e8"/>
+<rect x="150" y="400" width="40" height="55" rx="3" fill="#b0d4e8"/>
+<rect x="240" y="420" width="35" height="50" rx="3" fill="#b0d4e8"/>
+<rect x="390" y="400" width="38" height="52" rx="3" fill="#b0d4e8"/>
+<rect x="450" y="400" width="38" height="52" rx="3" fill="#b0d4e8"/>
+<!-- cioccolatino cubetto marrone caffelatte (grande, protagonista) -->
+<g transform="translate(480,350)">
+<!-- ombra -->
+<ellipse cx="105" cy="280" rx="115" ry="28" fill="#5d4037" opacity=".3"/>
+<!-- faccia laterale dx (3D) -->
+<path d="M190,30 L240,0 L240,250 L190,280Z" fill="#5d4037"/>
+<!-- faccia superiore (3D) -->
+<path d="M20,0 L190,30 L240,0 L70,-30Z" fill="#a1887f"/>
+<!-- faccia frontale -->
+<rect x="20" y="30" width="170" height="250" rx="4" fill="#8B5E3C"/>
+<!-- glassa / texture -->
+<rect x="20" y="30" width="170" height="250" rx="4" fill="none" stroke="#6d4c41" stroke-width="3"/>
+<line x1="105" y1="30" x2="105" y2="280" stroke="#6d4c41" stroke-width="2" opacity=".5"/>
+<line x1="20" y1="155" x2="190" y2="155" stroke="#6d4c41" stroke-width="2" opacity=".5"/>
+<!-- granelli di zucchero brillantini giallo -->
+<circle cx="55" cy="80" r="5" fill="#FFE135" opacity=".95"/>
+<circle cx="90" cy="60" r="4" fill="#FFE135" opacity=".9"/>
+<circle cx="130" cy="75" r="6" fill="#FFE135" opacity=".95"/>
+<circle cx="165" cy="55" r="4" fill="#FFE135" opacity=".9"/>
+<circle cx="50" cy="120" r="5" fill="#FFE135" opacity=".85"/>
+<circle cx="100" cy="130" r="4" fill="#FFE135" opacity=".9"/>
+<circle cx="150" cy="115" r="5" fill="#FFE135" opacity=".95"/>
+<circle cx="75" cy="170" r="4" fill="#FFE135" opacity=".85"/>
+<circle cx="120" cy="185" r="6" fill="#FFE135" opacity=".9"/>
+<circle cx="160" cy="170" r="4" fill="#FFE135" opacity=".85"/>
+<circle cx="55" cy="220" r="5" fill="#FFE135" opacity=".9"/>
+<circle cx="105" cy="235" r="4" fill="#FFE135" opacity=".85"/>
+<circle cx="148" cy="220" r="5" fill="#FFE135" opacity=".9"/>
+<!-- faccia occhi buffi -->
+<circle cx="75" cy="100" r="18" fill="white"/>
+<circle cx="125" cy="100" r="18" fill="white"/>
+<circle cx="75" cy="100" r="10" fill="#3e2723"/>
+<circle cx="125" cy="100" r="10" fill="#3e2723"/>
+<circle cx="70" cy="96" r="4" fill="white"/>
+<circle cx="120" cy="96" r="4" fill="white"/>
+<!-- sopracciglio preoccupato -->
+<path d="M60 78 Q75 72 90 78" stroke="#3e2723" stroke-width="4" fill="none"/>
+<path d="M110 78 Q125 72 140 78" stroke="#3e2723" stroke-width="4" fill="none"/>
+<!-- bocca triste -->
+<path d="M75 130 Q100 120 125 130" stroke="#3e2723" stroke-width="4" fill="none" stroke-linecap="round"/>
+<!-- goccioline di sudore -->
+<ellipse cx="40" cy="90" rx="7" ry="10" fill="#b0d4e8" opacity=".8"/>
+<ellipse cx="168" cy="85" rx="6" ry="9" fill="#b0d4e8" opacity=".8"/>
+</g>
+<!-- ombra sul pavimento -->
+<ellipse cx="620" cy="660" rx="130" ry="30" fill="#5d4037" opacity=".2"/>
+<!-- nuvole soffici (rifugio) -->
+<ellipse cx="300" cy="130" rx="120" ry="50" fill="white" opacity=".9"/>
+<ellipse cx="380" cy="110" rx="100" ry="45" fill="white" opacity=".9"/>
+<ellipse cx="200" cy="145" rx="80" ry="38" fill="white" opacity=".85"/>
+</svg>

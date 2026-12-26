@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="L'Orologio del Campanile che voleva Ballare">
+<title>L'Orologio del Campanile che voleva Ballare</title>
+<defs>
+<linearGradient id="sky22" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fffde7"/><stop offset="1" stop-color="#fff9c4"/></linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#sky22)"/>
+<!-- cielo alba Messina -->
+<rect x="0" y="0" width="1200" height="400" fill="#fff9c4"/>
+<!-- stretto di Messina sullo sfondo -->
+<rect x="0" y="600" width="1200" height="300" fill="#80deea" opacity=".5"/>
+<!-- Campanile del Duomo di Messina (famoso per l'orologio astronomico) -->
+<rect x="440" y="100" width="320" height="800" rx="8" fill="#fff9c4"/>
+<!-- facciata barocca -->
+<rect x="450" y="110" width="300" height="780" rx="6" fill="#fff59d"/>
+<line x1="450" y1="200" x2="750" y2="200" stroke="#f9a825" stroke-width="3" opacity=".5"/>
+<line x1="450" y1="350" x2="750" y2="350" stroke="#f9a825" stroke-width="3" opacity=".5"/>
+<line x1="450" y1="500" x2="750" y2="500" stroke="#f9a825" stroke-width="3" opacity=".5"/>
+<!-- colonnine decorative -->
+<rect x="450" y="110" width="15" height="780" fill="#ffe082" opacity=".5"/>
+<rect x="735" y="110" width="15" height="780" fill="#ffe082" opacity=".5"/>
+<!-- Grande orologio (con quadrante ornato) -->
+<circle cx="600" cy="300" r="115" fill="#fff9c4" stroke="#f9a825" stroke-width="8"/>
+<circle cx="600" cy="300" r="102" fill="#fffde7" stroke="#f9a825" stroke-width="3"/>
+<!-- numeri orologio -->
+<text x="593" y="215" font-size="22" fill="#5d4037" font-family="serif" font-weight="bold">XII</text>
+<text x="688" y="308" font-size="22" fill="#5d4037" font-family="serif" font-weight="bold">III</text>
+<text x="597" y="402" font-size="22" fill="#5d4037" font-family="serif" font-weight="bold">VI</text>
+<text x="502" y="308" font-size="22" fill="#5d4037" font-family="serif" font-weight="bold">IX</text>
+<!-- lancette -->
+<line x1="600" y1="300" x2="600" y2="215" stroke="#5d4037" stroke-width="8" stroke-linecap="round"/>
+<line x1="600" y1="300" x2="668" y2="340" stroke="#8d6e63" stroke-width="5" stroke-linecap="round"/>
+<!-- centro orologio -->
+<circle cx="600" cy="300" r="10" fill="#5d4037"/>
+<!-- Leone d'oro (animatronic del campanile) -->
+<g transform="translate(400,460)">
+<ellipse cx="0" cy="20" rx="70" ry="55" fill="#ffd54f"/>
+<ellipse cx="-55" cy="50" rx="28" ry="18" fill="#ffe082"/>
+<ellipse cx="55" cy="50" rx="28" ry="18" fill="#ffe082"/>
+<!-- testa leone -->
+<circle cx="0" cy="-40" r="62" fill="#ffd54f"/>
+<!-- criniera -->
+<circle cx="0" cy="-40" r="78" fill="#ff8f00" opacity=".7"/>
+<circle cx="0" cy="-50" r="62" fill="#ffd54f"/>
+<!-- occhi -->
+<circle cx="-22" cy="-45" r="13" fill="#fff"/>
+<circle cx="22" cy="-45" r="13" fill="#fff"/>
+<circle cx="-22" cy="-45" r="7" fill="#212121"/>
+<circle cx="22" cy="-45" r="7" fill="#212121"/>
+<!-- naso -->
+<ellipse cx="0" cy="-22" rx="10" ry="7" fill="#e65100"/>
+<!-- bocca -->
+<path d="M-18 -8 Q0 8 18 -8" stroke="#e65100" stroke-width="4" fill="none" stroke-linecap="round"/>
+<!-- note musicali -->
+<text x="85" y="-50" font-size="32" fill="#ffe082" font-family="serif">♪</text>
+<text x="110" y="-20" font-size="24" fill="#ffcc02" font-family="serif">♫</text>
+</g>
+<!-- Gallo arancio pastello (altro animatronic) -->
+<g transform="translate(760,430)">
+<!-- corpo -->
+<ellipse cx="0" cy="30" rx="50" ry="60" fill="#ffcc80"/>
+<ellipse cx="0" cy="10" rx="42" ry="45" fill="#ffe0b2"/>
+<!-- cresta -->
+<path d="M-10,-80 Q-5,-110 5,-85 Q10,-115 18,-88 Q25,-118 22,-85" stroke="#ff5722" stroke-width="8" fill="none" stroke-linecap="round"/>
+<!-- testa -->
+<circle cx="5" cy="-50" r="38" fill="#ffcc80"/>
+<!-- occhio -->
+<circle cx="-8" cy="-55" r="11" fill="white"/>
+<circle cx="-8" cy="-55" r="6" fill="#212121"/>
+<!-- becco -->
+<polygon points="30,-45 55,-38 30,-31" fill="#ff7043"/>
+<!-- bargigli -->
+<ellipse cx="28" cy="-25" rx="10" ry="15" fill="#e53935"/>
+<!-- ali -->
+<ellipse cx="-55" cy="0" rx="35" ry="50" fill="#ffa726" transform="rotate(-20,-55,0)"/>
+<!-- zampe -->
+<line x1="-20" y1="90" x2="-25" y2="140" stroke="#ff7043" stroke-width="6"/>
+<line x1="20" y1="90" x2="25" y2="140" stroke="#ff7043" stroke-width="6"/>
+<!-- note musicali -->
+<text x="-80" y="-80" font-size="28" fill="#ffe082" font-family="serif">♫</text>
+</g>
+<!-- stelle e luna residue nell'alba -->
+<circle cx="200" cy="80" r="4" fill="#ffe082" opacity=".5"/>
+<circle cx="350" cy="50" r="3" fill="#ffe082" opacity=".4"/>
+<circle cx="900" cy="70" r="3.5" fill="#ffe082" opacity=".5"/>
+<!-- piazza di Messina ai piedi -->
+<rect x="0" y="820" width="1200" height="80" fill="#efebe9"/>
+<ellipse cx="600" cy="820" rx="500" ry="30" fill="#efebe9"/>
+</svg>

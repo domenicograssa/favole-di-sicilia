@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="La Tartaruga che scoprì l'Isola di Favignana">
+<title>La Tartaruga che scoprì l'Isola di Favignana</title>
+<defs>
+<linearGradient id="sea16" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#80deea"/><stop offset="1" stop-color="#b2ebf2"/></linearGradient>
+<linearGradient id="sky16" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#b3e5fc"/><stop offset="1" stop-color="#e1f5fe"/></linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#sky16)"/>
+<rect x="0" y="320" width="1200" height="580" fill="url(#sea16)" opacity=".88"/>
+<!-- sabbia bianca Favignana sul fondo -->
+<ellipse cx="600" cy="900" rx="700" ry="200" fill="#fffde7"/>
+<ellipse cx="600" cy="850" rx="500" ry="120" fill="#fff9c4" opacity=".7"/>
+<!-- isola Favignana sullo sfondo -->
+<path d="M350 340 Q500 290 700 310 Q850 325 980 350 Q900 340 700 355 Q500 365 350 340Z" fill="#a5d6a7"/>
+<ellipse cx="660" cy="330" rx="320" ry="50" fill="#81c784" opacity=".7"/>
+<!-- alberi sull'isola -->
+<rect x="500" y="282" width="12" height="40" fill="#5d4037"/>
+<ellipse cx="506" cy="275" rx="22" ry="30" fill="#388e3c"/>
+<rect x="620" y="278" width="12" height="40" fill="#5d4037"/>
+<ellipse cx="626" cy="271" rx="25" ry="32" fill="#43a047"/>
+<rect x="720" y="285" width="10" height="35" fill="#5d4037"/>
+<ellipse cx="725" cy="278" rx="20" ry="28" fill="#388e3c"/>
+<!-- tartaruga marina verde salvia -->
+<g transform="translate(420,530)">
+<!-- pinne posteriori -->
+<ellipse cx="130" cy="60" rx="55" ry="22" fill="#8FAF7E" transform="rotate(30,130,60)"/>
+<ellipse cx="130" cy="-60" rx="55" ry="22" fill="#8FAF7E" transform="rotate(-30,130,-60)"/>
+<!-- pinne anteriori -->
+<ellipse cx="-90" cy="65" rx="70" ry="22" fill="#8FAF7E" transform="rotate(20,-90,65)"/>
+<ellipse cx="-90" cy="-65" rx="70" ry="22" fill="#8FAF7E" transform="rotate(-20,-90,-65)"/>
+<!-- guscio decorato -->
+<ellipse cx="0" cy="0" rx="140" ry="110" fill="#8FAF7E"/>
+<!-- scudi del guscio -->
+<ellipse cx="0" cy="0" rx="75" ry="58" fill="#a5c28e"/>
+<line x1="-70" y1="-28" x2="70" y2="-28" stroke="#6d9660" stroke-width="3"/>
+<line x1="-70" y1="28" x2="70" y2="28" stroke="#6d9660" stroke-width="3"/>
+<line x1="0" y1="-58" x2="0" y2="58" stroke="#6d9660" stroke-width="3"/>
+<line x1="-50" y1="-50" x2="50" y2="50" stroke="#6d9660" stroke-width="2" opacity=".5"/>
+<line x1="50" y1="-50" x2="-50" y2="50" stroke="#6d9660" stroke-width="2" opacity=".5"/>
+<!-- testa -->
+<ellipse cx="-155" cy="0" rx="38" ry="30" fill="#8FAF7E"/>
+<!-- occhio dolce -->
+<circle cx="-168" cy="-10" r="10" fill="white"/>
+<circle cx="-168" cy="-10" r="6" fill="#37474f"/>
+<circle cx="-165" cy="-13" r="2.5" fill="white"/>
+<!-- bocca sorridente -->
+<path d="M-178 8 Q-160 20 -142 8" stroke="#5d7a52" stroke-width="3" fill="none" stroke-linecap="round"/>
+</g>
+<!-- pesci colorati -->
+<ellipse cx="200" cy="600" rx="22" ry="10" fill="#ffe082"/>
+<polygon points="222,600 238,593 238,607" fill="#ffe082"/>
+<circle cx="210" cy="596" r="3" fill="#333"/>
+<ellipse cx="900" cy="580" rx="18" ry="8" fill="#f48fb1"/>
+<polygon points="918,580 932,574 932,586" fill="#f48fb1"/>
+<ellipse cx="1050" cy="620" rx="20" ry="9" fill="#b39ddb"/>
+<polygon points="1070,620 1085,614 1085,626" fill="#b39ddb"/>
+<!-- coralli -->
+<path d="M130 780 L130 720 L110 700 M130 740 L150 720 M130 760 L115 745" stroke="#ef9a9a" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M1080 790 L1080 730 L1060 710 M1080 750 L1100 730 M1080 770 L1065 755" stroke="#80cbc4" stroke-width="5" fill="none" stroke-linecap="round"/>
+<!-- sole -->
+<circle cx="1050" cy="150" r="75" fill="#ffe082" opacity=".9"/>
+<!-- riflesso sole -->
+<ellipse cx="950" cy="325" rx="180" ry="10" fill="#ffe082" opacity=".3"/>
+<!-- bolle -->
+<circle cx="350" cy="450" r="7" fill="white" opacity=".4"/>
+<circle cx="370" cy="410" r="5" fill="white" opacity=".35"/>
+<circle cx="600" cy="440" r="8" fill="white" opacity=".4"/>
+</svg>

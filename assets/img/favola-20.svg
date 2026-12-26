@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="La Paladina Rosa e il Drago dei Fichi d'India">
+<title>La Paladina Rosa e il Drago dei Fichi d'India</title>
+<defs>
+<linearGradient id="sky20" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fce4ec"/><stop offset="1" stop-color="#ffe0b2"/></linearGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#sky20)"/>
+<!-- terreno siciliano -->
+<rect x="0" y="680" width="1200" height="220" fill="#d4b896"/>
+<rect x="0" y="700" width="1200" height="200" fill="#c8a878"/>
+<!-- fichi d'india sfondo (piante tipiche siciliane) -->
+<g transform="translate(900,450)">
+<rect x="-15" y="0" width="30" height="200" rx="8" fill="#558b2f"/>
+<ellipse cx="-40" cy="-30" rx="35" ry="50" fill="#689f38" transform="rotate(-20,-40,-30)"/>
+<ellipse cx="40" cy="-20" rx="35" ry="50" fill="#558b2f" transform="rotate(15,40,-20)"/>
+<ellipse cx="0" cy="-70" rx="38" ry="55" fill="#689f38" transform="rotate(-5,0,-70)"/>
+<!-- frutti (fichi d'india) -->
+<ellipse cx="-65" cy="-50" rx="16" ry="22" fill="#e91e63"/>
+<ellipse cx="60" cy="-40" rx="16" ry="22" fill="#ff5722"/>
+<ellipse cx="-10" cy="-95" rx="16" ry="22" fill="#e91e63"/>
+<ellipse cx="30" cy="-95" rx="14" ry="20" fill="#ff7043"/>
+</g>
+<g transform="translate(1050,520)">
+<rect x="-12" y="0" width="24" height="160" rx="6" fill="#558b2f"/>
+<ellipse cx="-30" cy="-25" rx="28" ry="42" fill="#689f38" transform="rotate(-15,-30,-25)"/>
+<ellipse cx="30" cy="-15" rx="28" ry="42" fill="#558b2f" transform="rotate(20,30,-15)"/>
+<ellipse cx="-50" cy="-40" rx="14" ry="20" fill="#e91e63"/>
+<ellipse cx="48" cy="-32" rx="14" ry="20" fill="#ff5722"/>
+</g>
+<!-- Drago cicciottello e pacifico - color verde/verde pastello con puntini -->
+<g transform="translate(680,380)">
+<!-- coda arricciolata -->
+<path d="M100,120 Q180,80 190,140 Q200,200 140,210" stroke="#81c784" stroke-width="30" fill="none" stroke-linecap="round"/>
+<!-- zampe posteriori -->
+<ellipse cx="80" cy="210" rx="40" ry="25" fill="#a5d6a7" transform="rotate(20,80,210)"/>
+<ellipse cx="-30" cy="225" rx="40" ry="25" fill="#a5d6a7" transform="rotate(-10,-30,225)"/>
+<!-- corpo cicciottello -->
+<ellipse cx="0" cy="80" rx="110" ry="130" fill="#81c784"/>
+<ellipse cx="0" cy="50" rx="90" ry="105" fill="#a5d6a7"/>
+<!-- pancia -->
+<ellipse cx="10" cy="90" rx="60" ry="80" fill="#c8e6c9"/>
+<!-- zampe anteriori -->
+<ellipse cx="-100" cy="100" rx="35" ry="22" fill="#a5d6a7" transform="rotate(-20,-100,100)"/>
+<ellipse cx="110" cy="90" rx="35" ry="22" fill="#a5d6a7" transform="rotate(25,110,90)"/>
+<!-- collo -->
+<rect x="-30" y="-90" width="60" height="100" rx="25" fill="#81c784"/>
+<!-- testa grande e tonda -->
+<circle cx="0" cy="-120" r="85" fill="#81c784"/>
+<circle cx="0" cy="-130" r="70" fill="#a5d6a7"/>
+<!-- narici -->
+<circle cx="-20" cy="-90" r="8" fill="#66bb6a"/>
+<circle cx="20" cy="-90" r="8" fill="#66bb6a"/>
+<!-- occhi grandi dolci -->
+<circle cx="-38" cy="-135" r="24" fill="white"/>
+<circle cx="38" cy="-135" r="24" fill="white"/>
+<circle cx="-38" cy="-135" r="14" fill="#2e7d32"/>
+<circle cx="38" cy="-135" r="14" fill="#2e7d32"/>
+<circle cx="-33" cy="-140" r="5" fill="white"/>
+<circle cx="43" cy="-140" r="5" fill="white"/>
+<!-- sorriso -->
+<path d="M-35 -95 Q0 -80 35 -95" stroke="#388e3c" stroke-width="4" fill="none" stroke-linecap="round"/>
+<!-- piccole ali -->
+<ellipse cx="-100" cy="-60" rx="50" ry="25" fill="#c8e6c9" transform="rotate(-30,-100,-60)"/>
+<ellipse cx="100" cy="-60" rx="50" ry="25" fill="#c8e6c9" transform="rotate(30,100,-60)"/>
+<!-- puntini sul corpo -->
+<circle cx="-30" cy="40" r="8" fill="#66bb6a" opacity=".6"/>
+<circle cx="30" cy="60" r="8" fill="#66bb6a" opacity=".6"/>
+<circle cx="0" cy="20" r="7" fill="#66bb6a" opacity=".5"/>
+</g>
+<!-- gelato in mano al drago -->
+<g transform="translate(800,310)">
+<rect x="-12" y="0" width="24" height="50" rx="3" fill="#bcaaa4"/><!-- cono -->
+<path d="M-12,0 L12,0 L0,-10Z" fill="#a1887f"/>
+<!-- palla gelato giallo crema -->
+<circle cx="0" cy="-28" r="35" fill="#fff9c4"/>
+<circle cx="0" cy="-38" r="28" fill="#fffde7"/>
+<!-- glassa colata -->
+<path d="M-20,-15 Q-28,0 -32,12" stroke="#ffe082" stroke-width="5" fill="none"/>
+<path d="M20,-15 Q28,0 32,12" stroke="#ffe082" stroke-width="5" fill="none"/>
+<!-- ciliegina -->
+<circle cx="0" cy="-62" r="10" fill="#e53935"/>
+<line x1="0" y1="-72" x2="0" y2="-80" stroke="#388e3c" stroke-width="2"/>
+</g>
+<!-- Paladina Rosa (bambina con armatura rosa confetto) -->
+<g transform="translate(280,340)">
+<!-- gambe -->
+<rect x="-28" y="200" width="25" height="120" rx="8" fill="#FFB7C5"/>
+<rect x="8" y="200" width="25" height="120" rx="8" fill="#FFB7C5"/>
+<!-- stivali -->
+<rect x="-32" y="305" width="33" height="30" rx="5" fill="#e91e63"/>
+<rect x="4" y="305" width="33" height="30" rx="5" fill="#e91e63"/>
+<!-- corpo/armatura -->
+<rect x="-55" y="80" width="110" height="130" rx="20" fill="#FFB7C5"/>
+<rect x="-45" y="90" width="90" height="110" rx="15" fill="#ffd6e0"/>
+<!-- linee armatura -->
+<line x1="0" y1="90" x2="0" y2="190" stroke="#ff8fab" stroke-width="3"/>
+<line x1="-40" y1="130" x2="40" y2="130" stroke="#ff8fab" stroke-width="3"/>
+<!-- stelle decorative armatura -->
+<polygon points="0,105 4,117 17,117 7,124 10,137 0,130 -10,137 -7,124 -17,117 -4,117" fill="#ffe082"/>
+<!-- braccio con lancia -->
+<rect x="-70" y="100" width="22" height="90" rx="8" fill="#FFB7C5"/>
+<rect x="50" y="100" width="22" height="90" rx="8" fill="#FFB7C5"/>
+<!-- lancia -->
+<rect x="68" y="40" width="8" height="160" rx="3" fill="#a1887f"/>
+<polygon points="72,40 58,65 86,65" fill="#ffe082"/>
+<!-- scudo rotondo rosa -->
+<circle cx="-90" cy="140" r="40" fill="#FFB7C5" stroke="#ff8fab" stroke-width="4"/>
+<polygon points="-90,115 -83,133 -65,133 -79,143 -73,162 -90,151 -107,162 -101,143 -115,133 -97,133" fill="#ffe082"/>
+<!-- testa -->
+<circle cx="0" cy="40" r="48" fill="#f5d5b0"/>
+<!-- capelli -->
+<ellipse cx="0" cy="10" rx="50" ry="35" fill="#8d6e63"/>
+<!-- elmo rosa -->
+<path d="M-50,20 Q-50,-30 0,-42 Q50,-30 50,20Z" fill="#FFB7C5"/>
+<rect x="-15" y="-44" width="30" height="14" rx="4" fill="#FFB7C5"/>
+<!-- visiera -->
+<rect x="-20" y="5" width="40" height="20" rx="3" fill="#ffd6e0"/>
+<!-- occhi -->
+<circle cx="-15" cy="42" r="7" fill="#37474f"/>
+<circle cx="15" cy="42" r="7" fill="#37474f"/>
+<!-- bocca coraggiosa -->
+<path d="M-12 58 Q0 65 12 58" stroke="#c2185b" stroke-width="3" fill="none" stroke-linecap="round"/>
+</g>
+<!-- stelle e luna -->
+<circle cx="1100" cy="100" r="50" fill="#fff9c4" opacity=".8"/>
+<circle cx="1125" cy="90" r="45" fill="url(#sky20)" opacity=".9"/>
+</svg>
